@@ -42,6 +42,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="720" height="512" alt="EDM EX NO 1" src="https://github.com/user-attachments/assets/5c78127c-2d03-4dd3-a3cc-5924753c743f" />
 
 
 ## RESULT
